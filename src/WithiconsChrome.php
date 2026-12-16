@@ -10,8 +10,17 @@ namespace IconifySet;
  */
 enum WithiconsChrome: string
 {
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:a-arrow-down */
+    case AArrowDown = 'withicons-chrome:a-arrow-down';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:a-arrow-up */
+    case AArrowUp = 'withicons-chrome:a-arrow-up';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:a-large-small */
     case ALargeSmall = 'withicons-chrome:a-large-small';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:abacus */
+    case Abacus = 'withicons-chrome:abacus';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:accessibility */
     case Accessibility = 'withicons-chrome:accessibility';
@@ -36,6 +45,9 @@ enum WithiconsChrome: string
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:alarm-clock-off */
     case AlarmClockOff = 'withicons-chrome:alarm-clock-off';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:alarm-clock-plus */
+    case AlarmClockPlus = 'withicons-chrome:alarm-clock-plus';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:alert-circle */
     case AlertCircle = 'withicons-chrome:alert-circle';
@@ -73,6 +85,9 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:angry */
     case Angry = 'withicons-chrome:angry';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:ant */
+    case Ant = 'withicons-chrome:ant';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:aperture */
     case Aperture = 'withicons-chrome:aperture';
 
@@ -94,6 +109,15 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:armchair */
     case Armchair = 'withicons-chrome:armchair';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:arrow-big-down */
+    case ArrowBigDown = 'withicons-chrome:arrow-big-down';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:arrow-big-left */
+    case ArrowBigLeft = 'withicons-chrome:arrow-big-left';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:arrow-big-right */
+    case ArrowBigRight = 'withicons-chrome:arrow-big-right';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:arrow-big-up */
     case ArrowBigUp = 'withicons-chrome:arrow-big-up';
 
@@ -109,6 +133,9 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:arrow-down-to-line */
     case ArrowDownToLine = 'withicons-chrome:arrow-down-to-line';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:arrow-down-up */
+    case ArrowDownUp = 'withicons-chrome:arrow-down-up';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:arrow-left */
     case ArrowLeft = 'withicons-chrome:arrow-left';
 
@@ -120,6 +147,9 @@ enum WithiconsChrome: string
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:arrow-right */
     case ArrowRight = 'withicons-chrome:arrow-right';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:arrow-right-left */
+    case ArrowRightLeft = 'withicons-chrome:arrow-right-left';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:arrow-right-to-line */
     case ArrowRightToLine = 'withicons-chrome:arrow-right-to-line';
@@ -274,6 +304,9 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:avatar-woman-hijab */
     case AvatarWomanHijab = 'withicons-chrome:avatar-woman-hijab';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:avocado */
+    case Avocado = 'withicons-chrome:avocado';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:award */
     case Award = 'withicons-chrome:award';
 
@@ -298,14 +331,26 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:badge-dollar-sign */
     case BadgeDollarSign = 'withicons-chrome:badge-dollar-sign';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:badge-help */
+    case BadgeHelp = 'withicons-chrome:badge-help';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:badge-info */
     case BadgeInfo = 'withicons-chrome:badge-info';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:badge-minus */
+    case BadgeMinus = 'withicons-chrome:badge-minus';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:badge-percent */
     case BadgePercent = 'withicons-chrome:badge-percent';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:badge-plus */
+    case BadgePlus = 'withicons-chrome:badge-plus';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:badge-x */
     case BadgeX = 'withicons-chrome:badge-x';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:baggage-claim */
+    case BaggageClaim = 'withicons-chrome:baggage-claim';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:baguette */
     case Baguette = 'withicons-chrome:baguette';
@@ -327,6 +372,9 @@ enum WithiconsChrome: string
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:banknote */
     case Banknote = 'withicons-chrome:banknote';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:banknote-arrow-up */
+    case BanknoteArrowUp = 'withicons-chrome:banknote-arrow-up';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:barcode */
     case Barcode = 'withicons-chrome:barcode';
@@ -363,6 +411,12 @@ enum WithiconsChrome: string
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:bed */
     case Bed = 'withicons-chrome:bed';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:bed-double */
+    case BedDouble = 'withicons-chrome:bed-double';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:bed-single */
+    case BedSingle = 'withicons-chrome:bed-single';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:bee */
     case Bee = 'withicons-chrome:bee';
@@ -412,11 +466,17 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:black-cat */
     case BlackCat = 'withicons-chrome:black-cat';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:blinds */
+    case Blinds = 'withicons-chrome:blinds';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:blocks */
     case Blocks = 'withicons-chrome:blocks';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:bluetooth */
     case Bluetooth = 'withicons-chrome:bluetooth';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:bluetooth-connected */
+    case BluetoothConnected = 'withicons-chrome:bluetooth-connected';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:bluetooth-off */
     case BluetoothOff = 'withicons-chrome:bluetooth-off';
@@ -432,6 +492,9 @@ enum WithiconsChrome: string
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:book */
     case Book = 'withicons-chrome:book';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:book-heart */
+    case BookHeart = 'withicons-chrome:book-heart';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:book-marked */
     case BookMarked = 'withicons-chrome:book-marked';
@@ -466,6 +529,9 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:boxes */
     case Boxes = 'withicons-chrome:boxes';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:boxing-glove */
+    case BoxingGlove = 'withicons-chrome:boxing-glove';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:braces */
     case Braces = 'withicons-chrome:braces';
 
@@ -489,6 +555,9 @@ enum WithiconsChrome: string
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:briefcase-medical */
     case BriefcaseMedical = 'withicons-chrome:briefcase-medical';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:bring-to-front */
+    case BringToFront = 'withicons-chrome:bring-to-front';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:broom */
     case Broom = 'withicons-chrome:broom';
@@ -517,11 +586,17 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:cable */
     case Cable = 'withicons-chrome:cable';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:cable-car */
+    case CableCar = 'withicons-chrome:cable-car';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:cactus */
     case Cactus = 'withicons-chrome:cactus';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:cake */
     case Cake = 'withicons-chrome:cake';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:cake-slice */
+    case CakeSlice = 'withicons-chrome:cake-slice';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:calculator */
     case Calculator = 'withicons-chrome:calculator';
@@ -535,8 +610,17 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:calendar-clock */
     case CalendarClock = 'withicons-chrome:calendar-clock';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:calendar-cog */
+    case CalendarCog = 'withicons-chrome:calendar-cog';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:calendar-dates */
+    case CalendarDates = 'withicons-chrome:calendar-dates';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:calendar-days */
     case CalendarDays = 'withicons-chrome:calendar-days';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:calendar-fold */
+    case CalendarFold = 'withicons-chrome:calendar-fold';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:calendar-heart */
     case CalendarHeart = 'withicons-chrome:calendar-heart';
@@ -565,6 +649,9 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:camera-off */
     case CameraOff = 'withicons-chrome:camera-off';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:camera-plus */
+    case CameraPlus = 'withicons-chrome:camera-plus';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:candy */
     case Candy = 'withicons-chrome:candy';
 
@@ -586,6 +673,9 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:car-front */
     case CarFront = 'withicons-chrome:car-front';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:caravan */
+    case Caravan = 'withicons-chrome:caravan';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:carrot */
     case Carrot = 'withicons-chrome:carrot';
 
@@ -601,8 +691,14 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:cash-register */
     case CashRegister = 'withicons-chrome:cash-register';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:cassette-tape */
+    case CassetteTape = 'withicons-chrome:cassette-tape';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:cast */
     case Cast = 'withicons-chrome:cast';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:castle */
+    case Castle = 'withicons-chrome:castle';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:cat */
     case Cat = 'withicons-chrome:cat';
@@ -634,6 +730,9 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:chart-bar-increasing */
     case ChartBarIncreasing = 'withicons-chrome:chart-bar-increasing';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:chart-bubble */
+    case ChartBubble = 'withicons-chrome:chart-bubble';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:chart-candlestick */
     case ChartCandlestick = 'withicons-chrome:chart-candlestick';
 
@@ -649,6 +748,9 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:chart-gantt */
     case ChartGantt = 'withicons-chrome:chart-gantt';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:chart-histogram */
+    case ChartHistogram = 'withicons-chrome:chart-histogram';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:chart-line */
     case ChartLine = 'withicons-chrome:chart-line';
 
@@ -658,11 +760,20 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:chart-pie */
     case ChartPie = 'withicons-chrome:chart-pie';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:chart-radar */
+    case ChartRadar = 'withicons-chrome:chart-radar';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:chart-scatter */
     case ChartScatter = 'withicons-chrome:chart-scatter';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:chart-spline */
     case ChartSpline = 'withicons-chrome:chart-spline';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:chart-treemap */
+    case ChartTreemap = 'withicons-chrome:chart-treemap';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:chart-waterfall */
+    case ChartWaterfall = 'withicons-chrome:chart-waterfall';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:check */
     case Check = 'withicons-chrome:check';
@@ -717,6 +828,9 @@ enum WithiconsChrome: string
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:chevrons-up-down */
     case ChevronsUpDown = 'withicons-chrome:chevrons-up-down';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:chili */
+    case Chili = 'withicons-chrome:chili';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:chinese-knot */
     case ChineseKnot = 'withicons-chrome:chinese-knot';
@@ -823,6 +937,9 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:clock-check */
     case ClockCheck = 'withicons-chrome:clock-check';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:clock-plus */
+    case ClockPlus = 'withicons-chrome:clock-plus';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:close */
     case Close = 'withicons-chrome:close';
 
@@ -853,8 +970,14 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:cloud-lightning */
     case CloudLightning = 'withicons-chrome:cloud-lightning';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:cloud-lock */
+    case CloudLock = 'withicons-chrome:cloud-lock';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:cloud-moon */
     case CloudMoon = 'withicons-chrome:cloud-moon';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:cloud-moon-rain */
+    case CloudMoonRain = 'withicons-chrome:cloud-moon-rain';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:cloud-off */
     case CloudOff = 'withicons-chrome:cloud-off';
@@ -913,6 +1036,9 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:contact */
     case Contact = 'withicons-chrome:contact';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:contact-round */
+    case ContactRound = 'withicons-chrome:contact-round';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:contactless */
     case Contactless = 'withicons-chrome:contactless';
 
@@ -934,6 +1060,9 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:copy-check */
     case CopyCheck = 'withicons-chrome:copy-check';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:copy-plus */
+    case CopyPlus = 'withicons-chrome:copy-plus';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:corner-down-left */
     case CornerDownLeft = 'withicons-chrome:corner-down-left';
 
@@ -945,6 +1074,9 @@ enum WithiconsChrome: string
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:corner-up-right */
     case CornerUpRight = 'withicons-chrome:corner-up-right';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:cow */
+    case Cow = 'withicons-chrome:cow';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:cpu */
     case Cpu = 'withicons-chrome:cpu';
@@ -969,6 +1101,9 @@ enum WithiconsChrome: string
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:crown */
     case Crown = 'withicons-chrome:crown';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:crutch */
+    case Crutch = 'withicons-chrome:crutch';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:crystal-ball */
     case CrystalBall = 'withicons-chrome:crystal-ball';
@@ -1021,17 +1156,26 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:dollar-sign */
     case DollarSign = 'withicons-chrome:dollar-sign';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:dolphin */
+    case Dolphin = 'withicons-chrome:dolphin';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:donut */
     case Donut = 'withicons-chrome:donut';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:door-closed */
     case DoorClosed = 'withicons-chrome:door-closed';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:door-lock */
+    case DoorLock = 'withicons-chrome:door-lock';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:door-open */
     case DoorOpen = 'withicons-chrome:door-open';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:download */
     case Download = 'withicons-chrome:download';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:drafting-compass */
+    case DraftingCompass = 'withicons-chrome:drafting-compass';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:drag-handle */
     case DragHandle = 'withicons-chrome:drag-handle';
@@ -1047,6 +1191,9 @@ enum WithiconsChrome: string
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:droplet */
     case Droplet = 'withicons-chrome:droplet';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:droplet-off */
+    case DropletOff = 'withicons-chrome:droplet-off';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:droplets */
     case Droplets = 'withicons-chrome:droplets';
@@ -1068,6 +1215,12 @@ enum WithiconsChrome: string
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:egg */
     case Egg = 'withicons-chrome:egg';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:egg-fried */
+    case EggFried = 'withicons-chrome:egg-fried';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:elephant */
+    case Elephant = 'withicons-chrome:elephant';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:eraser */
     case Eraser = 'withicons-chrome:eraser';
@@ -1105,6 +1258,9 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:fence */
     case Fence = 'withicons-chrome:fence';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:ferris-wheel */
+    case FerrisWheel = 'withicons-chrome:ferris-wheel';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:file */
     case File = 'withicons-chrome:file';
 
@@ -1113,6 +1269,12 @@ enum WithiconsChrome: string
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:file-audio */
     case FileAudio = 'withicons-chrome:file-audio';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:file-badge */
+    case FileBadge = 'withicons-chrome:file-badge';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:file-box */
+    case FileBox = 'withicons-chrome:file-box';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:file-chart */
     case FileChart = 'withicons-chrome:file-chart';
@@ -1135,6 +1297,9 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:file-down */
     case FileDown = 'withicons-chrome:file-down';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:file-heart */
+    case FileHeart = 'withicons-chrome:file-heart';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:file-image */
     case FileImage = 'withicons-chrome:file-image';
 
@@ -1143,6 +1308,9 @@ enum WithiconsChrome: string
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:file-json */
     case FileJson = 'withicons-chrome:file-json';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:file-key */
+    case FileKey = 'withicons-chrome:file-key';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:file-lock */
     case FileLock = 'withicons-chrome:file-lock';
@@ -1165,17 +1333,32 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:file-question */
     case FileQuestion = 'withicons-chrome:file-question';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:file-scan */
+    case FileScan = 'withicons-chrome:file-scan';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:file-search */
     case FileSearch = 'withicons-chrome:file-search';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:file-signature */
+    case FileSignature = 'withicons-chrome:file-signature';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:file-spreadsheet */
     case FileSpreadsheet = 'withicons-chrome:file-spreadsheet';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:file-symlink */
+    case FileSymlink = 'withicons-chrome:file-symlink';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:file-terminal */
+    case FileTerminal = 'withicons-chrome:file-terminal';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:file-text */
     case FileText = 'withicons-chrome:file-text';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:file-up */
     case FileUp = 'withicons-chrome:file-up';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:file-user */
+    case FileUser = 'withicons-chrome:file-user';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:file-video */
     case FileVideo = 'withicons-chrome:file-video';
@@ -1201,6 +1384,9 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:fingerprint */
     case Fingerprint = 'withicons-chrome:fingerprint';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:fire-extinguisher */
+    case FireExtinguisher = 'withicons-chrome:fire-extinguisher';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:firecracker */
     case Firecracker = 'withicons-chrome:firecracker';
 
@@ -1212,6 +1398,9 @@ enum WithiconsChrome: string
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:fish */
     case Fish = 'withicons-chrome:fish';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:fishing-rod */
+    case FishingRod = 'withicons-chrome:fishing-rod';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:flag */
     case Flag = 'withicons-chrome:flag';
@@ -1231,20 +1420,53 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:flask-conical */
     case FlaskConical = 'withicons-chrome:flask-conical';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:flask-round */
+    case FlaskRound = 'withicons-chrome:flask-round';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:flip-horizontal */
     case FlipHorizontal = 'withicons-chrome:flip-horizontal';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:flower */
     case Flower = 'withicons-chrome:flower';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:flower-2 */
+    case Flower_2 = 'withicons-chrome:flower-2';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:folder */
     case Folder = 'withicons-chrome:folder';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:folder-archive */
+    case FolderArchive = 'withicons-chrome:folder-archive';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:folder-check */
     case FolderCheck = 'withicons-chrome:folder-check';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:folder-closed */
+    case FolderClosed = 'withicons-chrome:folder-closed';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:folder-code */
+    case FolderCode = 'withicons-chrome:folder-code';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:folder-cog */
+    case FolderCog = 'withicons-chrome:folder-cog';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:folder-down */
     case FolderDown = 'withicons-chrome:folder-down';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:folder-git */
+    case FolderGit = 'withicons-chrome:folder-git';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:folder-heart */
+    case FolderHeart = 'withicons-chrome:folder-heart';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:folder-input */
+    case FolderInput = 'withicons-chrome:folder-input';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:folder-kanban */
+    case FolderKanban = 'withicons-chrome:folder-kanban';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:folder-key */
+    case FolderKey = 'withicons-chrome:folder-key';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:folder-lock */
     case FolderLock = 'withicons-chrome:folder-lock';
@@ -1255,11 +1477,20 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:folder-open */
     case FolderOpen = 'withicons-chrome:folder-open';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:folder-output */
+    case FolderOutput = 'withicons-chrome:folder-output';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:folder-pen */
+    case FolderPen = 'withicons-chrome:folder-pen';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:folder-plus */
     case FolderPlus = 'withicons-chrome:folder-plus';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:folder-search */
     case FolderSearch = 'withicons-chrome:folder-search';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:folder-sync */
+    case FolderSync = 'withicons-chrome:folder-sync';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:folder-tree */
     case FolderTree = 'withicons-chrome:folder-tree';
@@ -1279,8 +1510,14 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:footprints */
     case Footprints = 'withicons-chrome:footprints';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:forklift */
+    case Forklift = 'withicons-chrome:forklift';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:forward */
     case Forward = 'withicons-chrome:forward';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:french-fries */
+    case FrenchFries = 'withicons-chrome:french-fries';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:frown */
     case Frown = 'withicons-chrome:frown';
@@ -1320,6 +1557,9 @@ enum WithiconsChrome: string
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:git-branch-plus */
     case GitBranchPlus = 'withicons-chrome:git-branch-plus';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:git-cherry-pick */
+    case GitCherryPick = 'withicons-chrome:git-cherry-pick';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:git-commit */
     case GitCommit = 'withicons-chrome:git-commit';
@@ -1372,6 +1612,9 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:grid-2x2 */
     case Grid_2x2 = 'withicons-chrome:grid-2x2';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:grid-3x3 */
+    case Grid_3x3 = 'withicons-chrome:grid-3x3';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:grip-horizontal */
     case GripHorizontal = 'withicons-chrome:grip-horizontal';
 
@@ -1380,6 +1623,9 @@ enum WithiconsChrome: string
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:gulal */
     case Gulal = 'withicons-chrome:gulal';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:ham */
+    case Ham = 'withicons-chrome:ham';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:hammer */
     case Hammer = 'withicons-chrome:hammer';
@@ -1390,8 +1636,20 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:hand-coins */
     case HandCoins = 'withicons-chrome:hand-coins';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:hand-grab */
+    case HandGrab = 'withicons-chrome:hand-grab';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:hand-heart */
     case HandHeart = 'withicons-chrome:hand-heart';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:hand-helping */
+    case HandHelping = 'withicons-chrome:hand-helping';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:hand-metal */
+    case HandMetal = 'withicons-chrome:hand-metal';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:hand-sanitizer */
+    case HandSanitizer = 'withicons-chrome:hand-sanitizer';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:handshake */
     case Handshake = 'withicons-chrome:handshake';
@@ -1419,6 +1677,9 @@ enum WithiconsChrome: string
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:heading-3 */
     case Heading_3 = 'withicons-chrome:heading-3';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:heading-4 */
+    case Heading_4 = 'withicons-chrome:heading-4';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:headphones */
     case Headphones = 'withicons-chrome:headphones';
@@ -1471,6 +1732,9 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:history */
     case History = 'withicons-chrome:history';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:hockey */
+    case Hockey = 'withicons-chrome:hockey';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:holi-splash */
     case HoliSplash = 'withicons-chrome:holi-splash';
 
@@ -1483,8 +1747,14 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:hospital */
     case Hospital = 'withicons-chrome:hospital';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:hospital-bed */
+    case HospitalBed = 'withicons-chrome:hospital-bed';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:hot-cocoa */
     case HotCocoa = 'withicons-chrome:hot-cocoa';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:hot-dog */
+    case HotDog = 'withicons-chrome:hot-dog';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:hotel */
     case Hotel = 'withicons-chrome:hotel';
@@ -1501,20 +1771,35 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:ice-cream */
     case IceCream = 'withicons-chrome:ice-cream';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:ice-cream-bowl */
+    case IceCreamBowl = 'withicons-chrome:ice-cream-bowl';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:id-card */
     case IdCard = 'withicons-chrome:id-card';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:image */
     case Image = 'withicons-chrome:image';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:image-down */
+    case ImageDown = 'withicons-chrome:image-down';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:image-minus */
+    case ImageMinus = 'withicons-chrome:image-minus';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:image-off */
     case ImageOff = 'withicons-chrome:image-off';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:image-play */
+    case ImagePlay = 'withicons-chrome:image-play';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:image-plus */
     case ImagePlus = 'withicons-chrome:image-plus';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:image-sparkles */
     case ImageSparkles = 'withicons-chrome:image-sparkles';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:image-up */
+    case ImageUp = 'withicons-chrome:image-up';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:images */
     case Images = 'withicons-chrome:images';
@@ -1537,6 +1822,9 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:info-circle */
     case InfoCircle = 'withicons-chrome:info-circle';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:iron */
+    case Iron = 'withicons-chrome:iron';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:italic */
     case Italic = 'withicons-chrome:italic';
 
@@ -1558,14 +1846,23 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:kanban */
     case Kanban = 'withicons-chrome:kanban';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:kayak */
+    case Kayak = 'withicons-chrome:kayak';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:key */
     case Key = 'withicons-chrome:key';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:key-round */
     case KeyRound = 'withicons-chrome:key-round';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:key-square */
+    case KeySquare = 'withicons-chrome:key-square';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:keyboard */
     case Keyboard = 'withicons-chrome:keyboard';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:keyboard-off */
+    case KeyboardOff = 'withicons-chrome:keyboard-off';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:kite */
     case Kite = 'withicons-chrome:kite';
@@ -1573,11 +1870,20 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:laddoo */
     case Laddoo = 'withicons-chrome:laddoo';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:ladybug */
+    case Ladybug = 'withicons-chrome:ladybug';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:lamp */
     case Lamp = 'withicons-chrome:lamp';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:lamp-ceiling */
+    case LampCeiling = 'withicons-chrome:lamp-ceiling';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:lamp-desk */
     case LampDesk = 'withicons-chrome:lamp-desk';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:lamp-floor */
+    case LampFloor = 'withicons-chrome:lamp-floor';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:landmark */
     case Landmark = 'withicons-chrome:landmark';
@@ -1606,11 +1912,17 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:layout-list */
     case LayoutList = 'withicons-chrome:layout-list';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:layout-panel-left */
+    case LayoutPanelLeft = 'withicons-chrome:layout-panel-left';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:layout-template */
     case LayoutTemplate = 'withicons-chrome:layout-template';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:leaf */
     case Leaf = 'withicons-chrome:leaf';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:leafy-green */
+    case LeafyGreen = 'withicons-chrome:leafy-green';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:library */
     case Library = 'withicons-chrome:library';
@@ -1623,6 +1935,9 @@ enum WithiconsChrome: string
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:lightbulb-off */
     case LightbulbOff = 'withicons-chrome:lightbulb-off';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:lighthouse */
+    case Lighthouse = 'withicons-chrome:lighthouse';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:link */
     case Link = 'withicons-chrome:link';
@@ -1639,6 +1954,9 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:list-checks */
     case ListChecks = 'withicons-chrome:list-checks';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:list-collapse */
+    case ListCollapse = 'withicons-chrome:list-collapse';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:list-filter */
     case ListFilter = 'withicons-chrome:list-filter';
 
@@ -1654,11 +1972,17 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:list-plus */
     case ListPlus = 'withicons-chrome:list-plus';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:list-start */
+    case ListStart = 'withicons-chrome:list-start';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:list-todo */
     case ListTodo = 'withicons-chrome:list-todo';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:list-tree */
     case ListTree = 'withicons-chrome:list-tree';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:list-video */
+    case ListVideo = 'withicons-chrome:list-video';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:list-x */
     case ListX = 'withicons-chrome:list-x';
@@ -1668,6 +1992,9 @@ enum WithiconsChrome: string
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:loader-circle */
     case LoaderCircle = 'withicons-chrome:loader-circle';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:loader-pinwheel */
+    case LoaderPinwheel = 'withicons-chrome:loader-pinwheel';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:locate-fixed */
     case LocateFixed = 'withicons-chrome:locate-fixed';
@@ -1711,6 +2038,9 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:lunar-drum */
     case LunarDrum = 'withicons-chrome:lunar-drum';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:lungs */
+    case Lungs = 'withicons-chrome:lungs';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:magnet */
     case Magnet = 'withicons-chrome:magnet';
 
@@ -1750,11 +2080,17 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:map-pin-check */
     case MapPinCheck = 'withicons-chrome:map-pin-check';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:map-pin-house */
+    case MapPinHouse = 'withicons-chrome:map-pin-house';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:map-pin-off */
     case MapPinOff = 'withicons-chrome:map-pin-off';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:map-pin-plus */
     case MapPinPlus = 'withicons-chrome:map-pin-plus';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:map-pinned */
+    case MapPinned = 'withicons-chrome:map-pinned';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:marigold */
     case Marigold = 'withicons-chrome:marigold';
@@ -1774,6 +2110,9 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:megaphone */
     case Megaphone = 'withicons-chrome:megaphone';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:megaphone-off */
+    case MegaphoneOff = 'withicons-chrome:megaphone-off';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:meh */
     case Meh = 'withicons-chrome:meh';
 
@@ -1792,11 +2131,23 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:message-circle-more */
     case MessageCircleMore = 'withicons-chrome:message-circle-more';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:message-circle-off */
+    case MessageCircleOff = 'withicons-chrome:message-circle-off';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:message-circle-plus */
     case MessageCirclePlus = 'withicons-chrome:message-circle-plus';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:message-circle-question */
     case MessageCircleQuestion = 'withicons-chrome:message-circle-question';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:message-circle-reply */
+    case MessageCircleReply = 'withicons-chrome:message-circle-reply';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:message-circle-warning */
+    case MessageCircleWarning = 'withicons-chrome:message-circle-warning';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:message-circle-x */
+    case MessageCircleX = 'withicons-chrome:message-circle-x';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:message-square */
     case MessageSquare = 'withicons-chrome:message-square';
@@ -1807,8 +2158,17 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:message-square-dot */
     case MessageSquareDot = 'withicons-chrome:message-square-dot';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:message-square-heart */
+    case MessageSquareHeart = 'withicons-chrome:message-square-heart';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:message-square-more */
+    case MessageSquareMore = 'withicons-chrome:message-square-more';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:message-square-plus */
     case MessageSquarePlus = 'withicons-chrome:message-square-plus';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:message-square-quote */
+    case MessageSquareQuote = 'withicons-chrome:message-square-quote';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:message-square-text */
     case MessageSquareText = 'withicons-chrome:message-square-text';
@@ -1821,6 +2181,12 @@ enum WithiconsChrome: string
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:messages */
     case Messages = 'withicons-chrome:messages';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:messages-square */
+    case MessagesSquare = 'withicons-chrome:messages-square';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:mic-2 */
+    case Mic_2 = 'withicons-chrome:mic-2';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:mic-vocal */
     case MicVocal = 'withicons-chrome:mic-vocal';
@@ -1861,11 +2227,20 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:monitor */
     case Monitor = 'withicons-chrome:monitor';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:monitor-check */
+    case MonitorCheck = 'withicons-chrome:monitor-check';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:monitor-off */
     case MonitorOff = 'withicons-chrome:monitor-off';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:monitor-play */
+    case MonitorPlay = 'withicons-chrome:monitor-play';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:monitor-smartphone */
     case MonitorSmartphone = 'withicons-chrome:monitor-smartphone';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:monitor-speaker */
+    case MonitorSpeaker = 'withicons-chrome:monitor-speaker';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:moon */
     case Moon = 'withicons-chrome:moon';
@@ -1900,6 +2275,9 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:move */
     case Move = 'withicons-chrome:move';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:move-diagonal */
+    case MoveDiagonal = 'withicons-chrome:move-diagonal';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:mushroom */
     case Mushroom = 'withicons-chrome:mushroom';
 
@@ -1908,6 +2286,9 @@ enum WithiconsChrome: string
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:music-note */
     case MusicNote = 'withicons-chrome:music-note';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:music-off */
+    case MusicOff = 'withicons-chrome:music-off';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:navigation */
     case Navigation = 'withicons-chrome:navigation';
@@ -1942,6 +2323,9 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:octagon-x */
     case OctagonX = 'withicons-chrome:octagon-x';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:octopus */
+    case Octopus = 'withicons-chrome:octopus';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:oven */
     case Oven = 'withicons-chrome:oven';
 
@@ -1956,6 +2340,9 @@ enum WithiconsChrome: string
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:package-plus */
     case PackagePlus = 'withicons-chrome:package-plus';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:package-search */
+    case PackageSearch = 'withicons-chrome:package-search';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:package-x */
     case PackageX = 'withicons-chrome:package-x';
@@ -1983,6 +2370,9 @@ enum WithiconsChrome: string
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:panel-bottom */
     case PanelBottom = 'withicons-chrome:panel-bottom';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:panel-left */
+    case PanelLeft = 'withicons-chrome:panel-left';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:panel-left-close */
     case PanelLeftClose = 'withicons-chrome:panel-left-close';
@@ -2026,8 +2416,14 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:paw-print */
     case PawPrint = 'withicons-chrome:paw-print';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:peach */
+    case Peach = 'withicons-chrome:peach';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:peacock-feather */
     case PeacockFeather = 'withicons-chrome:peacock-feather';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:pear */
+    case Pear = 'withicons-chrome:pear';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:pen-line */
     case PenLine = 'withicons-chrome:pen-line';
@@ -2038,11 +2434,20 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:pencil */
     case Pencil = 'withicons-chrome:pencil';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:pencil-off */
+    case PencilOff = 'withicons-chrome:pencil-off';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:pencil-ruler */
     case PencilRuler = 'withicons-chrome:pencil-ruler';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:percent */
     case Percent = 'withicons-chrome:percent';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:person-cycling */
+    case PersonCycling = 'withicons-chrome:person-cycling';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:person-dancing */
+    case PersonDancing = 'withicons-chrome:person-dancing';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:person-running */
     case PersonRunning = 'withicons-chrome:person-running';
@@ -2052,6 +2457,9 @@ enum WithiconsChrome: string
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:person-swimming */
     case PersonSwimming = 'withicons-chrome:person-swimming';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:person-walking */
+    case PersonWalking = 'withicons-chrome:person-walking';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:phone */
     case Phone = 'withicons-chrome:phone';
@@ -2073,6 +2481,9 @@ enum WithiconsChrome: string
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:phone-outgoing */
     case PhoneOutgoing = 'withicons-chrome:phone-outgoing';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:phone-plus */
+    case PhonePlus = 'withicons-chrome:phone-plus';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:piano */
     case Piano = 'withicons-chrome:piano';
@@ -2104,6 +2515,9 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:pin-off */
     case PinOff = 'withicons-chrome:pin-off';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:pinata */
+    case Pinata = 'withicons-chrome:pinata';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:pipette */
     case Pipette = 'withicons-chrome:pipette';
 
@@ -2134,6 +2548,9 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:plum-blossom */
     case PlumBlossom = 'withicons-chrome:plum-blossom';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:plumbob */
+    case Plumbob = 'withicons-chrome:plumbob';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:plus */
     case Plus = 'withicons-chrome:plus';
 
@@ -2149,6 +2566,9 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:popcorn */
     case Popcorn = 'withicons-chrome:popcorn';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:postcard */
+    case Postcard = 'withicons-chrome:postcard';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:potted-plant */
     case PottedPlant = 'withicons-chrome:potted-plant';
 
@@ -2161,8 +2581,14 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:presentation */
     case Presentation = 'withicons-chrome:presentation';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:pretzel */
+    case Pretzel = 'withicons-chrome:pretzel';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:printer */
     case Printer = 'withicons-chrome:printer';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:printer-check */
+    case PrinterCheck = 'withicons-chrome:printer-check';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:projector */
     case Projector = 'withicons-chrome:projector';
@@ -2200,6 +2626,9 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:rangoli-pattern */
     case RangoliPattern = 'withicons-chrome:rangoli-pattern';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:rat */
+    case Rat = 'withicons-chrome:rat';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:receipt */
     case Receipt = 'withicons-chrome:receipt';
 
@@ -2220,6 +2649,9 @@ enum WithiconsChrome: string
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:redo */
     case Redo = 'withicons-chrome:redo';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:redo-2 */
+    case Redo_2 = 'withicons-chrome:redo-2';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:refresh */
     case Refresh = 'withicons-chrome:refresh';
@@ -2263,6 +2695,9 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:rocket */
     case Rocket = 'withicons-chrome:rocket';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:roller-coaster */
+    case RollerCoaster = 'withicons-chrome:roller-coaster';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:rolling-pin */
     case RollingPin = 'withicons-chrome:rolling-pin';
 
@@ -2271,6 +2706,9 @@ enum WithiconsChrome: string
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:rose-bouquet */
     case RoseBouquet = 'withicons-chrome:rose-bouquet';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:rotate-3d */
+    case Rotate_3d = 'withicons-chrome:rotate-3d';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:rotate-ccw */
     case RotateCcw = 'withicons-chrome:rotate-ccw';
@@ -2289,6 +2727,9 @@ enum WithiconsChrome: string
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:rss */
     case Rss = 'withicons-chrome:rss';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:rugby */
+    case Rugby = 'withicons-chrome:rugby';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:ruler */
     case Ruler = 'withicons-chrome:ruler';
@@ -2332,6 +2773,12 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:scan-face */
     case ScanFace = 'withicons-chrome:scan-face';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:scan-line */
+    case ScanLine = 'withicons-chrome:scan-line';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:scan-qr-code */
+    case ScanQrCode = 'withicons-chrome:scan-qr-code';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:scan-search */
     case ScanSearch = 'withicons-chrome:scan-search';
 
@@ -2346,6 +2793,9 @@ enum WithiconsChrome: string
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:screen-share */
     case ScreenShare = 'withicons-chrome:screen-share';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:screen-share-off */
+    case ScreenShareOff = 'withicons-chrome:screen-share-off';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:screwdriver */
     case Screwdriver = 'withicons-chrome:screwdriver';
@@ -2368,11 +2818,17 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:send-horizontal */
     case SendHorizontal = 'withicons-chrome:send-horizontal';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:send-to-back */
+    case SendToBack = 'withicons-chrome:send-to-back';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:server */
     case Server = 'withicons-chrome:server';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:server-cog */
     case ServerCog = 'withicons-chrome:server-cog';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:server-crash */
+    case ServerCrash = 'withicons-chrome:server-crash';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:server-off */
     case ServerOff = 'withicons-chrome:server-off';
@@ -2401,8 +2857,14 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:shield-alert */
     case ShieldAlert = 'withicons-chrome:shield-alert';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:shield-ban */
+    case ShieldBan = 'withicons-chrome:shield-ban';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:shield-check */
     case ShieldCheck = 'withicons-chrome:shield-check';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:shield-ellipsis */
+    case ShieldEllipsis = 'withicons-chrome:shield-ellipsis';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:shield-half */
     case ShieldHalf = 'withicons-chrome:shield-half';
@@ -2428,6 +2890,9 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:shirt */
     case Shirt = 'withicons-chrome:shirt';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:shoe */
+    case Shoe = 'withicons-chrome:shoe';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:shopping-bag */
     case ShoppingBag = 'withicons-chrome:shopping-bag';
 
@@ -2440,11 +2905,17 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:shopping-cart-plus */
     case ShoppingCartPlus = 'withicons-chrome:shopping-cart-plus';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:shopping-cart-x */
+    case ShoppingCartX = 'withicons-chrome:shopping-cart-x';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:shovel */
     case Shovel = 'withicons-chrome:shovel';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:shower-head */
     case ShowerHead = 'withicons-chrome:shower-head';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:shrimp */
+    case Shrimp = 'withicons-chrome:shrimp';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:shuffle */
     case Shuffle = 'withicons-chrome:shuffle';
@@ -2458,14 +2929,26 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:signal */
     case Signal = 'withicons-chrome:signal';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:signal-high */
+    case SignalHigh = 'withicons-chrome:signal-high';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:signal-zero */
+    case SignalZero = 'withicons-chrome:signal-zero';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:signature */
     case Signature = 'withicons-chrome:signature';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:signpost */
     case Signpost = 'withicons-chrome:signpost';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:sim-card */
+    case SimCard = 'withicons-chrome:sim-card';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:siren */
     case Siren = 'withicons-chrome:siren';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:skateboard */
+    case Skateboard = 'withicons-chrome:skateboard';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:skip-back */
     case SkipBack = 'withicons-chrome:skip-back';
@@ -2485,11 +2968,17 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:sliders */
     case Sliders = 'withicons-chrome:sliders';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:sliders-horizontal */
+    case SlidersHorizontal = 'withicons-chrome:sliders-horizontal';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:smartphone */
     case Smartphone = 'withicons-chrome:smartphone';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:smartphone-charging */
     case SmartphoneCharging = 'withicons-chrome:smartphone-charging';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:smartphone-lock */
+    case SmartphoneLock = 'withicons-chrome:smartphone-lock';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:smartphone-message */
     case SmartphoneMessage = 'withicons-chrome:smartphone-message';
@@ -2500,8 +2989,17 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:smile-plus */
     case SmilePlus = 'withicons-chrome:smile-plus';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:snail */
+    case Snail = 'withicons-chrome:snail';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:snake */
+    case Snake = 'withicons-chrome:snake';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:snow-globe */
     case SnowGlobe = 'withicons-chrome:snow-globe';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:snowboard */
+    case Snowboard = 'withicons-chrome:snowboard';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:snowflake */
     case Snowflake = 'withicons-chrome:snowflake';
@@ -2542,6 +3040,9 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:split */
     case Split = 'withicons-chrome:split';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:spray-can */
+    case SprayCan = 'withicons-chrome:spray-can';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:sprout */
     case Sprout = 'withicons-chrome:sprout';
 
@@ -2563,14 +3064,23 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:square-minus */
     case SquareMinus = 'withicons-chrome:square-minus';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:square-play */
+    case SquarePlay = 'withicons-chrome:square-play';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:square-plus */
     case SquarePlus = 'withicons-chrome:square-plus';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:square-split-horizontal */
+    case SquareSplitHorizontal = 'withicons-chrome:square-split-horizontal';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:square-terminal */
     case SquareTerminal = 'withicons-chrome:square-terminal';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:square-x */
     case SquareX = 'withicons-chrome:square-x';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:squirrel */
+    case Squirrel = 'withicons-chrome:squirrel';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:stamp */
     case Stamp = 'withicons-chrome:stamp';
@@ -2617,6 +3127,9 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:sun-moon */
     case SunMoon = 'withicons-chrome:sun-moon';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:sun-snow */
+    case SunSnow = 'withicons-chrome:sun-snow';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:sunrise */
     case Sunrise = 'withicons-chrome:sunrise';
 
@@ -2625,6 +3138,9 @@ enum WithiconsChrome: string
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:superscript */
     case Superscript = 'withicons-chrome:superscript';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:surfboard */
+    case Surfboard = 'withicons-chrome:surfboard';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:surprised */
     case Surprised = 'withicons-chrome:surprised';
@@ -2649,6 +3165,12 @@ enum WithiconsChrome: string
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:tablet */
     case Tablet = 'withicons-chrome:tablet';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:tablet-smartphone */
+    case TabletSmartphone = 'withicons-chrome:tablet-smartphone';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:taco */
+    case Taco = 'withicons-chrome:taco';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:tag */
     case Tag = 'withicons-chrome:tag';
@@ -2686,6 +3208,9 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:text-cursor-input */
     case TextCursorInput = 'withicons-chrome:text-cursor-input';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:text-quote */
+    case TextQuote = 'withicons-chrome:text-quote';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:text-search */
     case TextSearch = 'withicons-chrome:text-search';
 
@@ -2713,8 +3238,14 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:ticket */
     case Ticket = 'withicons-chrome:ticket';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:ticket-check */
+    case TicketCheck = 'withicons-chrome:ticket-check';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:ticket-percent */
     case TicketPercent = 'withicons-chrome:ticket-percent';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:tickets-plane */
+    case TicketsPlane = 'withicons-chrome:tickets-plane';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:timer */
     case Timer = 'withicons-chrome:timer';
@@ -2725,8 +3256,14 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:timer-reset */
     case TimerReset = 'withicons-chrome:timer-reset';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:toaster */
+    case Toaster = 'withicons-chrome:toaster';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:toggle */
     case Toggle = 'withicons-chrome:toggle';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:toggle-right */
+    case ToggleRight = 'withicons-chrome:toggle-right';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:toilet */
     case Toilet = 'withicons-chrome:toilet';
@@ -2749,6 +3286,9 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:tornado */
     case Tornado = 'withicons-chrome:tornado';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:tractor */
+    case Tractor = 'withicons-chrome:tractor';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:traffic-cone */
     case TrafficCone = 'withicons-chrome:traffic-cone';
 
@@ -2758,11 +3298,17 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:train */
     case Train = 'withicons-chrome:train';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:tram-front */
+    case TramFront = 'withicons-chrome:tram-front';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:trash */
     case Trash = 'withicons-chrome:trash';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:trash-2 */
     case Trash_2 = 'withicons-chrome:trash-2';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:trash-x */
+    case TrashX = 'withicons-chrome:trash-x';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:tree-deciduous */
     case TreeDeciduous = 'withicons-chrome:tree-deciduous';
@@ -2779,6 +3325,9 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:trending-up */
     case TrendingUp = 'withicons-chrome:trending-up';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:trending-up-down */
+    case TrendingUpDown = 'withicons-chrome:trending-up-down';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:triangle */
     case Triangle = 'withicons-chrome:triangle';
 
@@ -2788,11 +3337,17 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:truck */
     case Truck = 'withicons-chrome:truck';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:trumpet */
+    case Trumpet = 'withicons-chrome:trumpet';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:turtle */
     case Turtle = 'withicons-chrome:turtle';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:tv */
     case Tv = 'withicons-chrome:tv';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:tv-minimal */
+    case TvMinimal = 'withicons-chrome:tv-minimal';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:type */
     case Type = 'withicons-chrome:type';
@@ -2800,11 +3355,17 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:umbrella */
     case Umbrella = 'withicons-chrome:umbrella';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:umbrella-off */
+    case UmbrellaOff = 'withicons-chrome:umbrella-off';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:underline */
     case Underline = 'withicons-chrome:underline';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:undo */
     case Undo = 'withicons-chrome:undo';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:undo-2 */
+    case Undo_2 = 'withicons-chrome:undo-2';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:ungroup */
     case Ungroup = 'withicons-chrome:ungroup';
@@ -2842,6 +3403,9 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:user-heart */
     case UserHeart = 'withicons-chrome:user-heart';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:user-key */
+    case UserKey = 'withicons-chrome:user-key';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:user-lock */
     case UserLock = 'withicons-chrome:user-lock';
 
@@ -2856,6 +3420,12 @@ enum WithiconsChrome: string
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:user-round */
     case UserRound = 'withicons-chrome:user-round';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:user-round-check */
+    case UserRoundCheck = 'withicons-chrome:user-round-check';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:user-round-plus */
+    case UserRoundPlus = 'withicons-chrome:user-round-plus';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:user-search */
     case UserSearch = 'withicons-chrome:user-search';
@@ -2875,11 +3445,17 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:users-round */
     case UsersRound = 'withicons-chrome:users-round';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:users-x */
+    case UsersX = 'withicons-chrome:users-x';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:utensils */
     case Utensils = 'withicons-chrome:utensils';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:utensils-crossed */
     case UtensilsCrossed = 'withicons-chrome:utensils-crossed';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:vacuum */
+    case Vacuum = 'withicons-chrome:vacuum';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:variable */
     case Variable = 'withicons-chrome:variable';
@@ -2899,11 +3475,17 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:video-plus */
     case VideoPlus = 'withicons-chrome:video-plus';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:violin */
+    case Violin = 'withicons-chrome:violin';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:virus */
     case Virus = 'withicons-chrome:virus';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:voicemail */
     case Voicemail = 'withicons-chrome:voicemail';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:volcano */
+    case Volcano = 'withicons-chrome:volcano';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:volleyball */
     case Volleyball = 'withicons-chrome:volleyball';
@@ -2920,11 +3502,17 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:vr-headset */
     case VrHeadset = 'withicons-chrome:vr-headset';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:walkie-talkie */
+    case WalkieTalkie = 'withicons-chrome:walkie-talkie';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:wallet */
     case Wallet = 'withicons-chrome:wallet';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:wallet-cards */
     case WalletCards = 'withicons-chrome:wallet-cards';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:wallet-minimal */
+    case WalletMinimal = 'withicons-chrome:wallet-minimal';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:wand */
     case Wand = 'withicons-chrome:wand';
@@ -2944,6 +3532,9 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:water-balloon */
     case WaterBalloon = 'withicons-chrome:water-balloon';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:watermelon */
+    case Watermelon = 'withicons-chrome:watermelon';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:waves */
     case Waves = 'withicons-chrome:waves';
 
@@ -2956,8 +3547,14 @@ enum WithiconsChrome: string
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:weight */
     case Weight = 'withicons-chrome:weight';
 
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:whale */
+    case Whale = 'withicons-chrome:whale';
+
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:wheat */
     case Wheat = 'withicons-chrome:wheat';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:whistle */
+    case Whistle = 'withicons-chrome:whistle';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:wifi */
     case Wifi = 'withicons-chrome:wifi';
@@ -2982,6 +3579,9 @@ enum WithiconsChrome: string
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:workflow */
     case Workflow = 'withicons-chrome:workflow';
+
+    /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:worm */
+    case Worm = 'withicons-chrome:worm';
 
     /** @see https://icones.js.org/collection/withicons-chrome?icon=withicons-chrome:worried */
     case Worried = 'withicons-chrome:worried';
